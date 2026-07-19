@@ -62,8 +62,15 @@ Stabilized along the way with label smoothing, gradient clipping, a gentler LR s
 ```
 
 ## 🖥️ Running the Demo
+<img width="1584" height="715" alt="image" src="https://github.com/user-attachments/assets/704b590b-51e9-4b03-b4c0-49c258731eea" />
+<img width="1577" height="666" alt="image" src="https://github.com/user-attachments/assets/c36edc41-a72d-43c8-bc72-6c7e7a4431ee" />
+<img width="1568" height="689" alt="image" src="https://github.com/user-attachments/assets/391b2a44-7d2d-4465-9238-1e86e72533a9" />
+<img width="1571" height="672" alt="image" src="https://github.com/user-attachments/assets/290cf89c-0105-4957-8823-9df57d157bc5" />
+<img width="1568" height="697" alt="image" src="https://github.com/user-attachments/assets/6b39c1c7-da42-49f2-9455-d40ad2865c23" />
 
-![Demo Screenshot](demo_screenshot.png)
+
+
+
 
 ```bash
 pip install -q gradio torch numpy
